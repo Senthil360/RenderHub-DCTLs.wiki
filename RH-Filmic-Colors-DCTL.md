@@ -1,4 +1,4 @@
-# RH Filmic Colors v3.1 E 
+# RH Filmic Colors 
 ### 🎨 Color Behavior Engine for DaVinci Resolve
 
 > [!NOTE] 
