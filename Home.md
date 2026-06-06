@@ -36,6 +36,11 @@ A hue control tool that lets you control the saturation of a hue across shaodows
 
 👉 [RH Chroma Gate](RH-Chroma-Gate)
 
+### RH Hue Compressor
+A hue control tool that pulls stray hues toward their natural target angle.
+
+👉 [RH Hue Compressor](RH-Hue-Compressor)
+
 ---
 
 ## 🎛 Intended Workflow
