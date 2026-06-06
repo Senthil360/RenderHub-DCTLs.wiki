@@ -1,7 +1,7 @@
 # RH End Tones Sculptor
 ### 🎨 Shadow & Highlight Sculpting Engine
 
-**RH End Tones Sculptor** is a precision color sculpting tool focused on the extremes of the tonal range — shadows and highlights. It provides independent, zone-isolated control over RGB balance, saturation, and hue rotation for both ends of your image, using the **Petal Color Model (IQ Projection)** for all chroma operations. It also features a built-in live curve visualizer for instant feedback.
+**RH End Tones Sculptor** is a precision color sculpting tool focused on the extremes of the tonal range - shadows and highlights. It provides independent, zone-isolated control over RGB balance, saturation, and hue rotation for both ends of your image, using the **Petal Color Model (IQ Projection)** for all chroma operations. It also features a built-in live curve visualizer for instant feedback.
 
 This is not a global color balance tool. It is specifically designed to shape the **character** of your shadows and highlights without disturbing midtones.
 
