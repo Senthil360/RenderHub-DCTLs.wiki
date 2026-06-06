@@ -31,6 +31,11 @@ A tool to shape and tint your shadows and highlights creatively
 
 👉 [RH End Tones Sculptor](RH-End-Tones-Sculptor)
 
+### RH Chroma Gate
+A hue control tool that lets you control the saturation of a hue across shaodows, midtones and highlights
+
+👉 [RH Chroma Gate](RH-Chroma-Gate)
+
 ---
 
 ## 🎛 Intended Workflow
