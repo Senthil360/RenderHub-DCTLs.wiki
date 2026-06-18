@@ -5,6 +5,8 @@
 > **RH Filmic Colors is a color behavior tool, not a look preset.** 
 > It is designed to be used **once per shot** in a controlled position in the node tree to manage density, saturation, and tonal response.
 
+<img width="1000" src="https://github.com/user-attachments/assets/c7a1e045-d237-401b-9934-69f80888ebc6" />
+
 ---
 
 ## 📖 Table of Contents
