@@ -8,6 +8,9 @@
 <img width="1000" src="https://github.com/user-attachments/assets/c7a1e045-d237-401b-9934-69f80888ebc6" />
 
 ---
+<img width="1000" alt="Screenshot 2026-06-27 013628(1)" src="https://github.com/user-attachments/assets/03424737-c94b-4f84-940b-6af5977dac0d" />
+
+
 
 ## 📖 Table of Contents
 - [1. Recommended Node Placement](#1-recommended-node-placement-)
