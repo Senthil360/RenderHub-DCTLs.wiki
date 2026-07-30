@@ -41,6 +41,11 @@ A hue control tool that pulls stray hues toward their natural target angle.
 
 👉 [RH Hue Compressor](RH-Hue-Compressor)
 
+### RH Hybrid Dye Engine
+An advanced film emulation and color grading tool that blends between digital and film seamlessly.
+
+👉 [RH Hybrid Dye Engine](RH-Hybrid-Dye-Engine)
+
 ---
 
 ## 🎛 Intended Workflow
